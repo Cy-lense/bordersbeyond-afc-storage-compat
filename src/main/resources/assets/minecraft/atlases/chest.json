@@ -1,0 +1,172 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/araucaria"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/araucaria"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/araucaria"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/baobab"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/baobab"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/baobab"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/beech"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/beech"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/beech"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/cypress"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/cypress"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/cypress"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/eucalyptus"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/eucalyptus"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/eucalyptus"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/fig"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/fig"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/fig"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/ginkgo"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/ginkgo"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/ginkgo"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/hevea"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/hevea"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/hevea"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/ipe"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/ipe"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/ipe"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/ironwood"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/ironwood"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/ironwood"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/mahoe"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/mahoe"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/mahoe"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/mahogany"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/mahogany"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/mahogany"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/teak"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/teak"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/teak"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/tualang"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/tualang"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/tualang"
+    }
+  ]
+}
